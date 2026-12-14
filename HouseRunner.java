@@ -1,3 +1,8 @@
+/*  Name: Bryce Bolin
+    Assignment: House Project Midterm
+    Date: Dec 14, 2026
+ */
+
 public class HouseRunner
 {
     public static void main(String[] args)
